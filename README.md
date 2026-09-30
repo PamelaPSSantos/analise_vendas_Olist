@@ -1,2 +1,2 @@
 # Análise de vendas | Olist
-Projeto de análise de dados e BI utilizando Supabase para organização e modelagem dos dados, análise de performance de vendas e Python para automação do processo.
+Como uma operação de e-commerce pode usar dados de vendas, logística e experiência do cliente para identificar problemas de performance e oportunidades de melhoria?
